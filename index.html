@@ -4,9 +4,30 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <title>Smart Calculator</title>
+    <title>Smart Loan Calculator</title>
   </head>
   <body>
+    <main>
+      <header>
+        <h1>Smart Loan Calculator</h1>
+        <p>calculate your monthly payments and total interest easily</p>
+      </header>
+      <section id="inputLoan">
+        <p>Loan Amount (RP)</p>
+        <input type="number" name="amount" id="amount" placeholder="Enter loan amount" />
+        <p>Interest Rate (% per annum)</p>
+        <input type="number" name="rate" id="rate" placeholder="Enter interest rate" />
+        <p>Loan Term (years)</p>
+        <input type="number" name="term" id="term" placeholder="Enter loan term" />
+        <button>Calculate</button>
+      </section>
+      <section id="resultLoan">
+        <h2>Loan Summary</h2>
+        <p>Monthly Payment: <span id="monthlyPayment">Rp0</span></p>
+        <p>Total Interest: <span id="totalInterest">Rp0</span></p>
+        <p>Total Payment: <span id="totalPayment">Rp0</span></p>
+      </section>
+    </main>
     <script src="script.js"></script>
   </body>
 </html>
